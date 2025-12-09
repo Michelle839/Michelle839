@@ -4,10 +4,11 @@
       <img src="assets/img.png" width="220" />
     </td>
     <td>
-      <img src="https://readme-typing-svg.herokuapp.com? color=%236FDA44& size=32& center=true& vCenter=true& width=600& height=50& lines=I'm+Michelle+Rojas; Systems+Engineering+Student; Full+Stack+Developer" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.herokuapp.com?color=%236FDA44&size=32&center=true&vCenter=true&width=600&height=50&lines=I'm+Michelle+Rojas;Systems+Engineering+Student;Full+Stack+Developer" alt="Typing SVG" />
     </td>
   </tr>
 </table>
+
 
 ---
 
@@ -40,8 +41,11 @@
 
 ### **DevOps & Others**
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,postman,figma" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" height="50" />
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,figma" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" height="48" style="margin-left:10px;" />
+</p>
+
 
 ---
 
